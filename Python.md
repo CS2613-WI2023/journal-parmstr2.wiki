@@ -8,7 +8,7 @@ I found Python's four main data structures interesting in their functions. Two h
 
 
 # Under-the-hood  
-
+Is python a scripting or programming language? The answer to that question is apparently more complicated then I anticipated. The long and short of what I found is that there isn't really much of a distinction between the two these days. Python is an excellent example of this because while it is read line by line by an interpreter and therefore falls mostly under the category of scripting, it is also compiled into bytecode before being executed which greatly resembles a standard programming language.
 
 # Resources
 + https://www.w3schools.com/python/  
