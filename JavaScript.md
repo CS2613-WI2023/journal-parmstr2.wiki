@@ -11,6 +11,9 @@
 
 
 # Resources  
+###Looping Through Arrays  
+forEach: https://www.w3schools.com/jsref/jsref_foreach.asp  
+map: https://www.w3schools.com/jsref/jsref_foreach.asp  
 ### Asynchronous Programming
 https://javascript.info/async-await  
 https://www.youtube.com/watch?v=PoRJizFvM7s
