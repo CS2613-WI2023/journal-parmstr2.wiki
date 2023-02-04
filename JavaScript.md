@@ -11,6 +11,8 @@
 
 
 # Resources  
+### General Knowledge  
+https://eloquentjavascript.net/index.html
 ### Looping Through Arrays  
 forEach: https://www.w3schools.com/jsref/jsref_foreach.asp  
 map: https://www.w3schools.com/jsref/jsref_foreach.asp  
