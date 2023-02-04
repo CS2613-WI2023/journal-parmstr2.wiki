@@ -12,5 +12,5 @@
 
 # Resources  
 ### Asynchronous Programming
-https://javascript.info/async-await
+https://javascript.info/async-await  
 https://www.youtube.com/watch?v=PoRJizFvM7s
