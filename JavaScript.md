@@ -22,6 +22,7 @@ https://javascript.info/async-await
 https://www.youtube.com/watch?v=PoRJizFvM7s
 ### Reading Files
 https://nodejs.dev/en/learn/reading-files-with-nodejs/
+https://www.geeksforgeeks.org/node-js-fs-readfilesync-method/
 ### Awaiting Input
 https://stackoverflow.com/questions/12042534/node-js-synchronous-prompt  
 https://www.codecademy.com/article/getting-user-input-in-node-js
