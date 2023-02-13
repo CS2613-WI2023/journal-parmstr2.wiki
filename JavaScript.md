@@ -26,5 +26,5 @@ https://nodejs.dev/en/learn/reading-files-with-nodejs/
 https://stackoverflow.com/questions/12042534/node-js-synchronous-prompt  
 https://www.codecademy.com/article/getting-user-input-in-node-js  
 ### String Methods  
-https://www.w3schools.com/js/js_string_methods.asp
-https://www.w3schools.com/jsref/jsref_includes.asp
+https://www.w3schools.com/js/js_string_methods.asp  
+https://www.w3schools.com/jsref/jsref_includes.asp  
