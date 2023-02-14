@@ -5,6 +5,7 @@ The Syntax & Semantics of JavaScript is oddly unique given it's name. What I mea
 function greet(who) {
     return `Hello, ${who}!`;
 }
+
 // Function expression
 const greet = function(who) {
     return `Hello, ${who}`;
