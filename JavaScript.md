@@ -55,7 +55,11 @@ JavaScript works by way of references for objects but for primitive types such a
 Finally JavaScript supports both polymorphism and inheritance by way of prototypes. In JavaScript, every object has a prototype, which can be used to define shared properties and methods. However, JavaScript does not support multiple inheritance, as an object can only have one prototype. Instead, multiple inheritance can be simulated through a technique called mixin.
 
 # Under-the-hood  
-
+JavaScript can be used both for scripting and programming. JavaScript is often used as a client-side scripting language for web development. However, JavaScript can also be used as a server-side language, through platforms like Node.js, allowing for full-stack web development. JavaScript is an interpreted language, meaning that code is executed line by line, without needing to be compiled into machine code first.  
+  
+JavaScript manages memory through automatic garbage collection. Developers do not have direct access to memory management in JavaScript, as it is handled by the engine.  
+  
+JavaScript can interface with other languages through various mechanisms, such as web APIs, which provide a standardized way for JavaScript to communicate with external systems, and through libraries and frameworks that allow for integration with other programming languages. Additionally, JavaScript can be used with hardware through platforms like Arduino and Raspberry Pi, which provide JavaScript libraries for interacting with hardware devices.
 
 # Resources  
 ### General Knowledge  
@@ -75,3 +79,7 @@ https://www.codecademy.com/article/getting-user-input-in-node-js
 ### String Methods  
 https://www.w3schools.com/js/js_string_methods.asp  
 https://www.w3schools.com/jsref/jsref_includes.asp  
+### Memory Management  
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management  
+### Hardware Integration  
+https://freecontent.manning.com/how-javascript-and-hardware-work-together/
