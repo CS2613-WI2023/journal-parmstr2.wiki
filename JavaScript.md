@@ -11,6 +11,11 @@ const greet = function(who) {
     return `Hello, ${who}`;
 }
 ```
+In both of these cases to use the function we would call the function normally and pass it the required arguments like so
+```JavaScript
+greet('Paul');
+//Output would be: Hello, Paul
+```
 
 # Data Structures and Libraries  
 I found Python's four main data structures interesting in their functions, two however turned out to be key for my work. List and dictionaries I found quite interesting to use. Dictionaries especially, I found to be very interesting. The ability to store data with preset keys makes searching for information in the list quite trivial. Their ability to store basically any data type also makes them very versatile. Lists can be found in most languages and python doesn't really do anything to re-invent the wheel so to speak. The main thing that python does exceptionally well with lists is their built in methods. For example having a built in method for sorting was a god send in the assignments and being able to return the index of a given value made certain tasks much simpler.  
