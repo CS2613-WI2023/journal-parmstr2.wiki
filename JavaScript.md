@@ -2,20 +2,25 @@
 The Syntax & Semantics of JavaScript is oddly unique given it's name. What I mean by that is one might expect the language to look something like the language Java. This couldn't be farther from the truth however. While the languages do share some similarities, such as being object oriented (Which will be discussed more later) there structures and declarations are different in execution. For a good example of this we can look at functions. JavaScript has at least three ways to declare a function. Mind you 2 of them are very similar but regardless all 3 are as valid as the others. First we have what I would say is the normal way of declaring a function. This breaks down into 2 sections, function declaration and function expression. They are slightly different but ultimately the result is the same.  
 ```JavaScript
 // Function declaration
-function greet(who) {
-    return `Hello, ${who}!`;
+function plus(x, y) {
+    return x + y;
 }
 
 // Function expression
-const greet = function(who) {
-    return `Hello, ${who}`;
+const plus = function(x, y) {
+    return x + y;
 }
 ```
 In both of these cases to use the function we would call the function normally and pass it the required arguments like so...
 ```JavaScript
-greet('Paul');
-//Output would be: Hello, Paul
+console.log(plus('2,3'));
+//Output would be: 5
 ```
+The last way to make a function is what is referred to as an arrow function. Arrow functions are a more concise way of writing function that don't need a body. The best example I can think of is a function that only has one return.
+```JavaScript
+const plus = (x, y) => x + y;
+```
+This function is valid because arrow function have an implied return value for any function that only has one return. Arrow function are also anonymous meaning that they do not require a name to work. The above example assigns it to plus because otherwise you wouldn't be able to call it. It is however still useful if not given a name when using it for things like Promises. You do have to be careful about using arrow functions though. While I said they are a more concise way of writing functions they are not interchangeable. For more information on when and when not to use arrow function vs regular functions see [this page](https://www.freecodecamp.org/news/when-and-why-you-should-use-es6-arrow-functions-and-when-you-shouldnt-3d851d7f0b26/).
 
 # Data Structures and Libraries  
 I found Python's four main data structures interesting in their functions, two however turned out to be key for my work. List and dictionaries I found quite interesting to use. Dictionaries especially, I found to be very interesting. The ability to store data with preset keys makes searching for information in the list quite trivial. Their ability to store basically any data type also makes them very versatile. Lists can be found in most languages and python doesn't really do anything to re-invent the wheel so to speak. The main thing that python does exceptionally well with lists is their built in methods. For example having a built in method for sorting was a god send in the assignments and being able to return the index of a given value made certain tasks much simpler.  
