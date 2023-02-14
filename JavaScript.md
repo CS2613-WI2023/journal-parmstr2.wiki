@@ -11,7 +11,7 @@ const greet = function(who) {
     return `Hello, ${who}`;
 }
 ```
-In both of these cases to use the function we would call the function normally and pass it the required arguments like so
+In both of these cases to use the function we would call the function normally and pass it the required arguments like so...
 ```JavaScript
 greet('Paul');
 //Output would be: Hello, Paul
