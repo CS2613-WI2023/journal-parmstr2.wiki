@@ -1,1 +1,5 @@
-Paul's MATLAB/Octave journal
+# Syntax & Semantics  
+# Data Structures and Libraries  
+# Supported Paradigms  
+# Under-the-hood  
+# Resources
