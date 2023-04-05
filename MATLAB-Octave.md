@@ -48,11 +48,13 @@ rows = table_name(2:3, :);
 This was indispensable when reading through csv files. I was able to do equations on all the values of the table at once allowing for much more concise code.  
 The list of libraries that you have access to in MATLAB is very extensive. If you can't do something with the already expansive base MATLAB you can almost be certain that there is a library that will suit your needs. One of the libraries that we used for our assignments the curve fitting tool is an excellent example. In essence the curve fitting tool allowed for the plotting of smooth line graphs using scattered x and y points. The library was easy to access and use through MATLAB's software and it did it's job perfectly.
 # Supported Paradigms  
-Can create programs using both procedural and object-oriented techniques.  
+MATLAB supports both object-oriented and procedural program design.  
 # Under-the-hood  
-# Resources
-## General Information
+# Resources  
+## General Information  
 https://www.mathworks.com/help/matlab/getting-started-with-matlab.html  
 https://www.tutorialspoint.com/matlab/index.htm  
 ## Making functions  
-https://www.mathworks.com/help/matlab/matlab_prog/create-functions-in-files.html
+https://www.mathworks.com/help/matlab/matlab_prog/create-functions-in-files.html  
+## Object Oriented Programming  
+https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html  
