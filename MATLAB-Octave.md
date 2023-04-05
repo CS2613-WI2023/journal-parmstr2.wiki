@@ -46,13 +46,10 @@ and I wanted to access all of rows 2 and 3, all I would need to do is write...
 rows = table_name(2:3, :);
 ```
 This was indispensable when reading through csv files. I was able to do equations on all the values of the table at once allowing for much more concise code.  
-The list of libraries that you have access to in MATLAB is very extensive. If you can't do something with the already expansive base MATLAB you can almost be certain that there is a library that will suit your needs. One of the libraries that we used for our assignments the curve fitting tool is an excellent example. In essence the curve fitting tool allowed for the plotting of smooth line graphs using scattered x and y points. The library was easy to access and use through MATLAB's software and it did it's job perfectly.
+The list of libraries that you have access to in MATLAB is very extensive. If you can't do something with the already expansive base MATLAB you can almost be certain that there is a library that will suit your needs. One of the libraries that we used for our assignments the curve fitting tool is an excellent example. In essence the curve fitting tool allowed for the plotting of smooth line graphs using scattered x and y points. The library was easy to access and use through MATLAB's software and it did it's job perfectly.  
+
 # Supported Paradigms  
-MATLAB supports both object-oriented and procedural program design.  
-  
-MATLAB is strongly Typed.  
-  
-MATLAB is a mashup of paradigms but is more optimised towards for imperative and procedural strongly typed operations.  
+No matter your experience or complexity of your code MATLAB has you covered due to its wide scope. MATLAB supports both object-oriented and procedural program design. By comparison to other object-oriented languages MATLAB is weakly typed. They even state this on their own breakdown of the language compared to other languages which can be found [here](https://www.mathworks.com/help/matlab/matlab_oop/matlab-vs-other-oo-languages.html). [This](https://www.quora.com/What-programming-paradigm-does-MATLAB-follow) article on Quora probably puts things best "MATLAB is a mashup of paradigms but is more optimized towards for imperative and procedural strongly typed operations."  
   
 MATLAB uses pass-by-value semantics when passing arguments to functions and returning values from functions. While is some cases pass-by value results in copies of the original values being made in the called function there are advantages to it as well. Quoted from MATLAB themselves on [this](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html) page "When calling functions you know that the input variables are not modified in the caller's workspace. Therefore, you do not need to make copies of inputs inside a function or at a call site just to guard against the possibility that these values might be modified. Only the variables assigned to returned values are modified. You also avoid the possibility of corrupting workspace variables if an error occurs withing a function that has been passed a variable by reference."  
   
@@ -84,9 +81,22 @@ classdef ChildClass < ParentClass
 	
 end
 ```
-As well as polymorphism, quoted from MATLAB themselves "MATLAB classes support both inheritance of implemented methods from a superclass and the inheritance of interfaces defined by abstract methods in the superclass."
+As well as polymorphism, quoted from MATLAB themselves "MATLAB classes support both inheritance of implemented methods from a superclass and the inheritance of interfaces defined by abstract methods in the superclass."  
+
 # Under-the-hood  
-Is MATLAB a programming or scripting language? It's scripting with core functions pre-compiled as mex files.
+Is MATLAB a programming or scripting language? That's a somewhat complicated answer apparently. According to [MATLAB themselves](https://www.mathworks.com/products/matlab/programming-with-matlab.html#:~:text=MATLAB%20is%20a%20high-level,to%20developing%20large-scale%20applications.) "MATLAB is a high-level programming language designed for engineers and scientists that expresses matrix and array mathematics directly." Yet on their [forums](https://www.mathworks.com/matlabcentral/answers/151436-matlab-is-scripting-language-or-programming-language?s_tid=prof_contriblnk) it is stated that "The short answer is MATLAB is a scripting language, with core functions pre-compiled as mex files." So more then anything I guess it comes down to how things are actually implemented. Considering all MATLAB's help forums infer that we are writing scripts I would have to say that it is a scripting language.  
+  
+MATLAB is not compiled but interpreted. The interpreter reads the code and the runs it through their "JIT accelerator" to optimize the code. What this means is that it removes redundant code and re-orders the commands, if it improves the processing speed. The accelerated code is not written to the disk but only stored in memory so it is debatable if this can be called compiling or not.  
+  
+Due to MATLAB being a high-level language you do not have access to the memory directly through the language. There is a memory command available to the user that allows them to view information about the memory of the computer and the amount of memory being used by MATLAB but that is as close as you can get to editing the memory allowance. When you assign a numeric or character array to a variable, MATLAB allocates a contiguous block of memory and stores the array data in that block. MATLAB also stores information about the array data, such as its class and dimensions, in a small separate block of memory called a header.  
+  
+MATLAB interfaces exceptionally well both with other languages and hardware. With MATLAB you can reuse legacy code written in another programming language, create MATLAB powered responsive web sites, or program hardware using error-free embedded C-code generated directly from MATLAB. With MATLAB Engine APIs, you can use MATLAB from within another programming environment. The APIs enable execution of MATLAB commands from within your programming language without starting a desktop session of MATLAB. MATLAB Engine APIs are available for: 
++ C/C++
++ Fortran
++ Java
++ Python
++ COM components and applications including many programs written in languages such as Visual C#® .NET and Visual Basic® .NET  
+
 # Resources  
 ## General Information  
 https://www.mathworks.com/help/matlab/getting-started-with-matlab.html  
@@ -97,8 +107,8 @@ https://www.mathworks.com/help/matlab/matlab_prog/create-functions-in-files.html
 https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html  
 ## Mashup of Paradigms
 https://www.quora.com/What-programming-paradigm-does-MATLAB-follow  
-## Strong Typing
-https://www.mathworks.com/help/matlab/matlab_external/write-matlab-code-for-strongly-typed-interface.html  
+## Typing
+https://www.mathworks.com/help/matlab/matlab_oop/matlab-vs-other-oo-languages.html  
 ## Passing by value
 https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html  
 ## Supports Polymorphism  
@@ -107,3 +117,10 @@ https://www.geeksforgeeks.org/polymorphism-in-matlab/
 https://www.mathworks.com/help/matlab/matlab_oop/hierarchies-of-classes-concepts.html  
 ## Scripting or Programming Language?
 https://www.mathworks.com/matlabcentral/answers/151436-matlab-is-scripting-language-or-programming-language?s_tid=prof_contriblnk
+## Interpreter  
+https://www.mathworks.com/matlabcentral/answers/358105-is-matlab-a-compiler  
+## Allocating Memory  
+https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html  
+https://www.mathworks.com/help/matlab/ref/memory.html  
+## MATLAB Compatibility  
+https://www.mathworks.com/products/matlab/matlab-and-other-programming-languages.html#:~:text=With%20MATLAB®%2C%20you%20can,code%20generated%20directly%20from%20MATLAB.
