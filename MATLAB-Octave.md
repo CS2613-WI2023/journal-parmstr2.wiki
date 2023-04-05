@@ -25,11 +25,34 @@ Another feature unique to MATLAB is it's method for printing answers. Most langu
 ans^2   % ans = 144
 ```  
   
-Functions are unique  
+MATLAB also take a unique approach to handling function that in my own opinion is somewhat cumbersome. Unlike manly languages where you can create the function in line with the rest of the program, MATLAB makes you create a whole other file under a sperate file type. So if I wanted to make a function to add 2 numbers together as an example, I would first need to create a new file under the directory. Next I would write the function something along the lines of the following
+```matlab
+function f = add(n, y)
+  f= n + y;
+end
+```
+Finally I save this short function with the .m file type allowing me to use the function in my program. While not overly complicated this process is excessive by comparison to many other languages, where I just need to define the function in the same program and then call it in the same manner.
   
-User base  
 # Data Structures and Libraries  
+MATLAB has a variety of data structures and an even wider variety of libraries to use. Starting with the data structures of MATLAB it's structures include things like tables, matrixes, vectors, cell arrays and numeric types just to name a few. While I didn't get the to use all the varying types of data structures I found tables and matrixes to be extremely useful. Much of the information I processed while working on the assignments came in the form of either a table or a matrix. The great thing about working with these data types is it is extremely easy to access the data stored in the structure. All you need to do is specify the rows and columns you want and you'll have the data contained in that cell. Note that I also said rows and columns, meaning that you don't need to access one cell at a time you can access multiple. For example if I had the table...  
+| 2  | 3  | 4  | 5  | 6  |
+|----|----|----|----|----|
+| 15 | 34 | 4  | 54 | 84 |
+| 37 | 67 | 76 | 5  | 90 |
+| 76 | 54 | 7  | 9  | 67 |  
+  
+and I wanted to access all of rows 2 and 3, all I would need to do is write...  
+```matlab
+rows = table_name(2:3, :);
+```
+This was indispensable when reading through csv files. I was able to do equations on all the values of the table at once allowing for much more concise code.  
+The list of libraries that you have access to in MATLAB is very extensive. If you can't do something with the already expansive base MATLAB you can almost be certain that there is a library that will suit your needs. One of the libraries that we used for our assignments the curve fitting tool is an excellent example. In essence the curve fitting tool allowed for the plotting of smooth line graphs using scattered x and y points. The library was easy to access and use through MATLAB's software and it did it's job perfectly.
 # Supported Paradigms  
 Can create programs using both procedural and object-oriented techniques.  
 # Under-the-hood  
 # Resources
+## General Information
+https://www.mathworks.com/help/matlab/getting-started-with-matlab.html  
+https://www.tutorialspoint.com/matlab/index.htm  
+## Making functions  
+https://www.mathworks.com/help/matlab/matlab_prog/create-functions-in-files.html
