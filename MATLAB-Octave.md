@@ -48,8 +48,14 @@ rows = table_name(2:3, :);
 This was indispensable when reading through csv files. I was able to do equations on all the values of the table at once allowing for much more concise code.  
 The list of libraries that you have access to in MATLAB is very extensive. If you can't do something with the already expansive base MATLAB you can almost be certain that there is a library that will suit your needs. One of the libraries that we used for our assignments the curve fitting tool is an excellent example. In essence the curve fitting tool allowed for the plotting of smooth line graphs using scattered x and y points. The library was easy to access and use through MATLAB's software and it did it's job perfectly.
 # Supported Paradigms  
-MATLAB supports both object-oriented and procedural program design. MATLAB is strongly Typed. MATLAB is a mashup of paradigms but is more optimised towards for imperative and procedural strongly typed operations.  
+MATLAB supports both object-oriented and procedural program design.  
+  
+MATLAB is strongly Typed.  
+  
+MATLAB is a mashup of paradigms but is more optimised towards for imperative and procedural strongly typed operations.  
+  
 MATLAB uses pass-by-value semantics when passing arguments to functions and returning values from functions. While is some cases pass-by value results in copies of the original values being made in the called function there are advantages to it as well. Quoted from MATLAB themselves on [this](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html) page "When calling functions you know that the input variables are not modified in the caller's workspace. Therefore, you do not need to make copies of inputs inside a function or at a call site just to guard against the possibility that these values might be modified. Only the variables assigned to returned values are modified. You also avoid the possibility of corrupting workspace variables if an error occurs withing a function that has been passed a variable by reference."  
+  
 As said by [geeksforgeeks.org](https://www.geeksforgeeks.org/polymorphism-in-matlab/) MATLAB as it supports Object-Oriented programming also the supports Polymorphism. What this means is that you can override it's function to produce new features. For an example of this we can look at the following code provided by geeksforgeeks.org  
 ```matlab
 % Code for polymorphism in MATLAB
@@ -80,6 +86,7 @@ end
 ```
 As well as polymorphism, quoted from MATLAB themselves "MATLAB classes support both inheritance of implemented methods from a superclass and the inheritance of interfaces defined by abstract methods in the superclass."
 # Under-the-hood  
+Is MATLAB a programming or scripting language? It's scripting with core functions pre-compiled as mex files.
 # Resources  
 ## General Information  
 https://www.mathworks.com/help/matlab/getting-started-with-matlab.html  
@@ -98,3 +105,5 @@ https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-da
 https://www.geeksforgeeks.org/polymorphism-in-matlab/  
 ## Inheritance  
 https://www.mathworks.com/help/matlab/matlab_oop/hierarchies-of-classes-concepts.html  
+## Scripting or Programming Language?
+https://www.mathworks.com/matlabcentral/answers/151436-matlab-is-scripting-language-or-programming-language?s_tid=prof_contriblnk
